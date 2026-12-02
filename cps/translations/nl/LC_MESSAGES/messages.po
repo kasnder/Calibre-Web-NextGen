@@ -18539,7 +18539,7 @@ msgstr ""
 
 #: cps/templates/detail.html
 msgid "UUID"
-msgstr ""
+msgstr "UUID"
 
 #: cps/templates/detail.html
 msgid "UUID copied to clipboard"
@@ -18551,7 +18551,7 @@ msgstr ""
 
 #: cps/templates/detail.html
 msgid "Copy UUID"
-msgstr ""
+msgstr "UUID kopiëren"
 
 #: cps/templates/detail.html
 #, fuzzy
@@ -21961,3 +21961,12 @@ msgstr "Toon gelezen/niet gelezen selectie"
 
 #~ msgid "Calibre library rating (1-10)"
 #~ msgstr "Calibre-bibliotheekbeoordeling (1–10)"
+
+msgid "Could not copy. Select the UUID and copy it manually."
+msgstr "Kopiëren mislukt. Selecteer de UUID en kopieer deze handmatig."
+
+msgid "Enable Kobo sync in Basic settings"
+msgstr "Kobo-synchronisatie inschakelen in Basisinstellingen"
+
+msgid "An administrator needs to enable Kobo sync."
+msgstr "Een beheerder moet Kobo-synchronisatie inschakelen."
